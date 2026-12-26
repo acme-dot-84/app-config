@@ -1,5 +1,5 @@
 {
  "v": 1,
- "payload": "{\"expires\":1799529699,\"issued\":1798320099,\"relays\":[\"https://data-release.com\",\"https://fenghuang.store\",\"https://lingma-tech.xyz\",\"https://pro-gateway.space\",\"https://shujuchulii.com\",\"https://tianhe-compute.site\"],\"v\":1}",
- "sig": "ljFuz/pFEc8C4NfaV9w3FSXOqif9cqZAM6NOIrx2sID+6/E5WyvL4B9Vwh4PIA8qIcx1kxALXiHVIb6kOXB8Dg=="
+ "payload": "{\"expires\":1799530000,\"issued\":1798320400,\"relays\":[\"https://data-release.com\",\"https://fenghuang.store\",\"https://lingma-tech.xyz\",\"https://pro-gateway.space\",\"https://shujuchulii.com\",\"https://tianhe-compute.site\",\"https://yunapi.fun\"],\"v\":1}",
+ "sig": "XEFqUKCBUp6SbHaGbxW+9Se7mKEkDADMFxa8Nm5p/u7FVwxrkq7CV7sc0/LW7/fwMl5+DrGSVq1LYPsqSi5cCA=="
 }
